@@ -9,7 +9,7 @@
 // only `var`s and functions, which may be declared again.
 
 /** The languages offered besides "auto", by locale (a folder in _locales), in their own names. */
-var UI_LANGUAGES = { en: "English", ja: "日本語" };
+var UI_LANGUAGES = { en: "English", ja: "日本語", vi: "Tiếng Việt" };
 
 /** The chosen locale's messages (its messages.json), or null (or undefined) to follow the browser. */
 var uiMessages;

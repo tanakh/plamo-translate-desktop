@@ -33,6 +33,7 @@ pub fn looks_japanese(text: &str) -> bool {
 pub fn cut_marker(locale: &str) -> &'static str {
     match locale {
         "ja" => "〔繰り返しが止まらなかったため、この文の訳を打ち切りました〕",
+        "vi" => " [bản dịch bị cắt ở đây: nó cứ lặp đi lặp lại]",
         _ => " [translation cut off here: it kept repeating]",
     }
 }

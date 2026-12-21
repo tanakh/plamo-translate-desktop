@@ -1,6 +1,6 @@
 # PLaMo Translate Desktop
 
-[日本語](README.ja.md)
+[日本語](README.ja.md) [Tiếng Việt](README.vi.md)
 
 A desktop translation app that runs [PLaMo 3 Translate](https://www.preferred.jp/ja/blog/tech/plamo-3-translate-weight-release)
 locally on your computer. It works offline once a model is downloaded. Written in Rust with [GPUI](https://www.gpui.rs/).
@@ -22,7 +22,7 @@ locally on your computer. It works offline once a model is downloaded. Written i
     (the file names must be those the app uses, such as `plamo-3-translate-2b-Q4_K_M.gguf`). Models already downloaded are not moved.
     When PFN publishes a new version of a file you have, it stays usable, and its row says so with the date; **Update** downloads it.
 - Runs on the CPU (AVX2 or AVX-512) or on a GPU through Vulkan. Linux source builds can also use ROCm. The device is selectable; Automatic uses the fastest one measured on this PC, or else the discrete GPU.
-- English and Japanese UI. It follows the OS language by default and can be changed under Settings (the gear in the status bar). `PLAMO_LANG=ja` or `en` overrides both.
+- English, Japanese and Vietnamese UI. It follows the OS language by default and can be changed under Settings (the gear in the status bar). `PLAMO_LANG=ja`, `en` or `vi` overrides both.
 - Light and dark themes. The default follows the OS; Settings can fix either one.
 - **UI size** in Settings (100–200%) enlarges the interface on top of the display scaling of the OS, for a high-DPI display the desktop does not scale.
 - The source and the translation scroll together, and moving the caret in one selects the corresponding paragraph in the other (can be turned off in Settings).
@@ -38,6 +38,22 @@ locally on your computer. It works offline once a model is downloaded. Written i
   **Check for new versions** in Settings turns the check off; **Check now** there asks at once, next to the app's version.
 
 Shortcuts: `Ctrl+Enter` translates now. `Ctrl+Shift+C` copies the translation. `Ctrl+Q` quits. On macOS these are `Cmd+Enter`, `Cmd+Shift+C`, and `Cmd+Q`.
+
+## File translation
+
+The **Files** tab translates TXT, Markdown, Word (`.docx`) and PowerPoint (`.pptx`)
+using the same local model. Drop one file into the window or press `Ctrl+O` (`Cmd+O`
+on macOS), choose a language, translate, and save to a new name. Existing files are
+never overwritten. Cancelled jobs cannot be saved.
+
+Review locations identify retained source text and possible layout problems.
+PowerPoint text is shrunk only to 80% of its original size (with an 8 pt floor).
+Frames that still cannot fit keep the full translation at the original sizes and
+are flagged for review. Text originally smaller than 8 pt is not enlarged.
+Applied translations are not an accuracy score: check numbers, conditions and
+Office layout against the original. TXT and Markdown accept UTF-8 or BOM-marked
+UTF-16; convert legacy encodings to UTF-8 first. PDF file translation is not included.
+See [supported content and limits](docs/file-translation.md).
 
 ## Models and their license
 
@@ -147,7 +163,7 @@ When the app updates itself, the extension in its folder is updated with it, and
 (Developer mode must stay on: Chrome disables unpacked extensions without it).
 
 The extension's texts (the panel, the menus, and the box on the page) follow the browser's language;
-**Display language** under **Settings** in the panel sets English or Japanese instead, independently of the app.
+**Display language** under **Settings** in the panel sets English, Japanese or Vietnamese instead, independently of the app.
 
 The host uses the model and device selected in the app unless you choose others under **Settings** in the panel
 (any downloaded model; downloads stay in the app). It loads its own copy of the model, so with the app open as well the model is in memory twice.
@@ -279,6 +295,8 @@ and the NPU's compiled graphs (`openvino-cache/`) are kept in:
 - Windows: `%LOCALAPPDATA%\plamo-translate-desktop\data`
 - Linux: `~/.local/share/plamo-translate-desktop` (`$XDG_DATA_HOME`)
 - macOS: `~/Library/Application Support/plamo-translate-desktop`
+
+The Files tab stores copies of completed file translations in the local application data directory under `file-history/`. Use the delete button on a history row or **Clear history…** to remove the stored copies.
 
 The log records start-up, detected devices, model loads, downloads, deletions, settings changes, and where long texts were retried or cut, but never translated text.
 A log larger than 1 MiB is moved to `app.log.1` at start-up.

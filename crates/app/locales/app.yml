@@ -3,677 +3,1224 @@ _version: 2
 app.title:
   en: PLaMo Translate
   ja: PLaMo Translate
+  vi: PLaMo Translate
 
 source.placeholder:
   en: Type or paste text to translate
   ja: 翻訳するテキストを入力または貼り付け
+  vi: Nhập hoặc dán văn bản để dịch
 source.detect:
   en: Detect language
   ja: 言語を自動検出
+  vi: Phát hiện ngôn ngữ
 source.chars:
   en: "%{count} characters"
   ja: "%{count} 文字"
+  vi: "%{count} ký tự"
 target.ja_en:
   en: Japanese ⇄ English (auto)
   ja: 日本語 ⇄ 英語（自動）
+  vi: Tiếng Nhật ⇄ Tiếng Anh (tự động)
 style.default:
   en: Default style
   ja: 文体：指定なし
+  vi: Phong cách mặc định
 style.polite:
   en: Polite (desu/masu)
   ja: 敬体（です・ます）
+  vi: Lịch sự (desu/masu)
 style.plain:
   en: Plain (da/dearu)
   ja: 常体（だ・である）
+  vi: Đơn giản (da/dearu)
 search.language:
   en: Search languages
   ja: 言語を検索
+  vi: Tìm kiếm ngôn ngữ
 
 action.translate:
   en: Translate
   ja: 翻訳
+  vi: Dịch
 action.swap:
   en: Swap languages
   ja: 言語を入れ替え
+  vi: Hoán đổi ngôn ngữ
 action.stop:
   en: Stop
   ja: 中止
+  vi: Dừng
 action.copy:
   en: Copy
   ja: コピー
+  vi: Sao chép
 action.copied:
   en: Copied
   ja: コピーしました
+  vi: Đã sao chép
 action.clear:
   en: Clear
   ja: クリア
+  vi: Xoá
 options.toggle:
   en: Context & glossary
   ja: 文脈・用語集
+  vi: Ngữ cảnh & bảng thuật ngữ
 options.toggle_with_terms:
   en: "Context & glossary (%{count})"
   ja: "文脈・用語集（%{count}）"
+  vi: "Ngữ cảnh & bảng thuật ngữ (%{count})"
 options.context:
   en: Context (background for the translation, not translated)
   ja: 文脈（翻訳の参考情報。これ自体は翻訳されません）
+  vi: Ngữ cảnh (bối cảnh cho bản dịch, không được dịch)
 options.context_placeholder:
   en: "e.g. This is the help page of a project management tool."
   ja: "例: プロジェクト管理ツールのヘルプページです。"
+  vi: "Ví dụ: Đây là trang trợ giúp của một công cụ quản lý dự án."
 options.glossary:
   en: "Glossary (one term per line: source = target)"
   ja: "用語集（1 行に 1 語：原語 = 訳語）"
+  vi: "Bảng thuật ngữ (mỗi thuật ngữ một dòng: nguồn = đích)"
 options.glossary_placeholder:
   en: "オーナー = assignee"
   ja: "オーナー = assignee"
+  vi: "owner = người được giao"
 
 action.auto_translate:
   en: Auto
   ja: 自動翻訳
+  vi: Tự động
 
 status.loading:
   en: "Loading model… %{percent}%"
   ja: "モデルを読み込み中… %{percent}%"
+  vi: "Đang tải mô hình… %{percent}%"
 status.measuring_first:
   en: "Finding the fastest device on this PC (first start only)… %{step}/%{count}"
   ja: "この PC で一番速いデバイスを調べています（初回のみ）… %{step}/%{count}"
+  vi: "Tìm thiết bị nhanh nhất trên máy tính này (chỉ khi khởi động lần đầu)… %{step}/%{count}"
 status.measuring:
   en: "Measuring the devices… %{step}/%{count}"
   ja: "デバイスの速さを測っています… %{step}/%{count}"
+  vi: "Đo các thiết bị… %{step}/%{count}"
 status.ready:
   en: Ready
   ja: 準備完了
+  vi: Sẵn sàng
 status.translating:
   en: "Translating into %{lang}…"
   ja: "%{lang}に翻訳中…"
+  vi: "Dịch sang %{lang}…"
 status.tokens:
   en: "%{count} tokens"
   ja: "%{count} トークン"
+  vi: "%{count} token"
 status.remaining:
   en: "about %{time} left"
   ja: "残り約 %{time}"
+  vi: "còn khoảng %{time}"
 status.done:
   en: "Done in %{time} · %{tokens} tokens · %{speed} tok/s"
   ja: "完了（%{time}） · %{tokens} トークン · %{speed} tok/s"
+  vi: "Hoàn thành trong %{time} · %{tokens} token · %{speed} tok/s"
 status.done_cut:
   en: "Done in %{time} · %{tokens} tokens · %{speed} tok/s · %{count} passage(s) kept repeating and were cut (click to show)"
   ja: "完了（%{time}） · %{tokens} トークン · %{speed} tok/s · 繰り返しが止まらなかった %{count} か所を打ち切りました（クリックで表示）"
+  vi: "Hoàn thành trong %{time} · %{tokens} token · %{speed} token/s · %{count} đoạn văn bị lặp lại liên tục và đã bị cắt (nhấp để hiển thị)"
 time.seconds:
   en: "%{s} s"
   ja: "%{s} 秒"
+  vi: "%{s} s"
 time.minutes:
   en: "%{m} min %{s} s"
   ja: "%{m} 分 %{s} 秒"
+  vi: "%{m} phút %{s} giây"
 time.hours:
   en: "%{h} h %{m} min"
   ja: "%{h} 時間 %{m} 分"
+  vi: "%{h} giờ %{m} phút"
 status.cached:
   en: Done (cached)
   ja: 完了（キャッシュ）
+  vi: Hoàn tất (lưu trong bộ đệm)
 status.cached_cut:
   en: "Done (cached) · %{count} passage(s) kept repeating and were cut (click to show)"
   ja: "完了（キャッシュ） · 繰り返しが止まらなかった %{count} か所を打ち切りました（クリックで表示）"
+  vi: "Hoàn tất (lưu trong bộ đệm) · %{count} đoạn văn bị lặp lại liên tục và đã được cắt bỏ (nhấp để hiển thị)"
 status.stopped:
   en: Translation stopped
   ja: 翻訳を中止しました
+  vi: Dừng dịch
 status.truncated:
   en: The text is too long; the translation was cut off
   ja: テキストが長すぎるため、翻訳が途中で切れました
+  vi: Văn bản quá dài; bản dịch bị cắt bỏ
 status.error:
   en: "Error: %{message}"
   ja: "エラー: %{message}"
+  vi: "Lỗi: %{message}"
 status.model_missing:
   en: "Model file not found: %{path}"
   ja: "モデルファイルが見つかりません: %{path}"
+  vi: "Không tìm thấy tệp mô hình: %{path}"
 status.no_model:
   en: No model selected.
   ja: モデルが選択されていません。
+  vi: Chưa chọn mô hình.
 status.unloaded:
   en: Model unloaded.
   ja: モデルをアンロードしました。
+  vi: Mô hình đã được dỡ bỏ.
 
 models.title:
   en: Models and device
   ja: モデルと実行デバイス
+  vi: Mô hình và thiết bị
 
 backend.device:
   en: Device
   ja: 実行デバイス
+  vi: Thiết bị
 backend.auto:
   en: "Automatic (%{device})"
   ja: "自動（%{device}）"
+  vi: "Tự động (%{device})"
 backend.cpu:
   en: CPU only
   ja: CPU のみ
+  vi: Chỉ CPU
 backend.device_choice:
   en: "%{name} — %{description} (%{free} free)"
   ja: "%{name} — %{description}（空き %{free}）"
+  vi: "%{name} — %{description} (%{free} trống)"
 backend.measure:
   en: Measure and choose
   ja: 速さを測って選ぶ
+  vi: Đo lường và lựa chọn
 backend.measuring:
   en: Measuring…
   ja: 測定中…
+  vi: Đo lường…
 backend.measure_tooltip:
   en: "Translates a short text with the current model on the CPU and each GPU, and makes Automatic use the fastest. Takes from a few seconds to a minute."
   ja: "今のモデルで CPU と各 GPU に短い文章を訳させ、一番速いものを「自動」で使うようにします。数秒から 1 分ほどかかります。"
+  vi: "Dịch một văn bản ngắn bằng mô hình hiện tại trên CPU và mỗi GPU, đồng thời chọn tự động dùng cái nhanh nhất. Mất từ vài giây đến một phút."
 backend.measured:
   en: "Measured: %{results}"
   ja: "測定結果: %{results}"
+  vi: "Đã đo: %{results}"
 backend.measured_speed:
   en: "%{name} %{speed} tokens/s"
   ja: "%{name} 毎秒 %{speed} トークン"
+  vi: "%{name} %{speed} token/giây"
 backend.measured_failed:
   en: "%{name} did not run"
   ja: "%{name} は動作せず"
+  vi: "%{name} không chạy"
 backend.memory_warning:
   en: "This model may not fit on %{device}: it needs about %{required}, and %{available} is free."
   ja: "このモデルは %{device} に収まらない可能性があります（必要量 約 %{required}、空き %{available}）。"
+  vi: "Mô hình này có thể không vừa với %{device}: nó cần khoảng %{required}, và %{available} hiện có sẵn."
 
 models.choose:
   en: Choose a model…
   ja: モデルを選択…
+  vi: Chọn mô hình…
 models.license_name:
   en: PLaMo Community License
   ja: PLaMo コミュニティライセンス
+  vi: Giấy phép Cộng đồng PLaMo
 models.license_required:
   en: Downloading models requires accepting the PLaMo Community License.
   ja: モデルのダウンロードには PLaMo コミュニティライセンスへの同意が必要です。
+  vi: Các mô hình đang tải xuống yêu cầu chấp nhận Giấy phép Cộng đồng PLaMo.
 models.review_license:
   en: Review license
   ja: ライセンスを確認
+  vi: Xem lại giấy phép
 models.license_link:
   en: Read the full license
   ja: ライセンス全文を読む
+  vi: Đọc toàn văn giấy phép
 models.recommended:
   en: Recommended
   ja: おすすめ
+  vi: Khuyên dùng
 models.downloaded:
   en: Downloaded
   ja: ダウンロード済み
+  vi: Đã tải về
 models.in_use:
   en: In use
   ja: 使用中
+  vi: Đang sử dụng
 models.paused:
   en: "Paused at %{percent}%"
   ja: "%{percent}% で中断"
+  vi: "Tạm dừng ở %{percent}%"
 models.newer:
   en: A newer version is out
   ja: 新しい版があります
+  vi: Phiên bản mới hơn đã ra
 models.newer_dated:
   en: "A newer version is out (%{date})"
   ja: "新しい版があります（%{date}）"
+  vi: "Phiên bản mới hơn đã ra (%{date})"
 models.failed:
   en: "Failed: %{message}"
   ja: "失敗: %{message}"
+  vi: "Lỗi: %{message}"
 models.download:
   en: Download
   ja: ダウンロード
+  vi: Tải về
 models.resume:
   en: Resume
   ja: 再開
+  vi: Khôi phục
 models.update:
   en: Update
   ja: 更新
+  vi: Cập nhật
 models.retry:
   en: Retry
   ja: 再試行
+  vi: Thử lại
 models.cancel:
   en: Cancel
   ja: キャンセル
+  vi: Hủy
 models.use:
   en: Use
   ja: 使う
+  vi: Sử dụng
 models.delete:
   en: Delete
   ja: 削除
+  vi: Xóa
 models.unload:
   en: Unload
   ja: アンロード
+  vi: Xả tải
 models.delete_title:
   en: Delete this model?
   ja: このモデルを削除しますか？
+  vi: Xóa mô hình này?
 models.delete_body:
   en: "%{model} (%{size}) will be removed from this computer. You can download it again later."
   ja: "%{model}（%{size}）をこのコンピューターから削除します。後で再ダウンロードできます。"
+  vi: "%{model} (%{size}) sẽ được xóa khỏi máy tính này. Bạn có thể tải lại sau."
 models.folder:
   en: "Models folder: %{path}"
   ja: "保存先: %{path}"
+  vi: "Thư mục mô hình: %{path}"
 models.open_folder:
   en: Open
   ja: 開く
+  vi: Mở
 models.change_folder:
   en: Change…
   ja: 変更…
+  vi: Thay đổi…
 models.change_folder_note:
   en: Downloaded models stay where they are. Move them into the new folder to keep using them.
   ja: ダウンロード済みのモデルは移動しません。続けて使うには、新しい保存先へ移してください。
+  vi: Các mô hình đã tải về sẽ nằm ở nơi của chúng. Hãy di chuyển chúng sang thư mục mới để tiếp tục sử dụng.
 models.default_folder:
   en: Use the default
   ja: 既定に戻す
+  vi: Sử dụng mặc định
 models.choose_folder:
   en: Keep models here
   ja: ここに保存
+  vi: Giữ các mô hình tại đây
 models.folder_failed:
   en: "Cannot choose a folder: %{message}. The folder can also be set as \"models_dir\" in settings.json."
   ja: "保存先を選べません: %{message}。settings.json の \"models_dir\" でも指定できます。"
+  vi: "Không thể chọn thư mục: %{message}. Thư mục này cũng có thể được thiết lập thành \"models_dir\" trong settings.json."
 
 lang.ja:
   en: Japanese
   ja: 日本語
+  vi: Tiếng Nhật
 lang.ja_easy:
   en: Easy Japanese (experimental)
   ja: やさしい日本語（実験的）
+  vi: Tiếng Nhật đơn giản (thử nghiệm)
 lang.en:
   en: English
   ja: 英語
+  vi: Tiếng Anh
 lang.zh_hans:
   en: Chinese (Simplified)
   ja: 中国語（簡体字）
+  vi: Tiếng Trung (Giản thể)
 lang.zh_hant:
   en: Chinese (Traditional)
   ja: 中国語（繁体字）
+  vi: Tiếng Trung (Phồn thể)
 lang.ko:
   en: Korean
   ja: 韓国語
+  vi: Tiếng Hàn
 lang.ar:
   en: Arabic
   ja: アラビア語
+  vi: Tiếng Ả Rập
 lang.az:
   en: Azerbaijani
   ja: アゼルバイジャン語
+  vi: Tiếng Azerbaijan
 lang.be:
   en: Belarusian
   ja: ベラルーシ語
+  vi: Tiếng Belarus
 lang.bg:
   en: Bulgarian
   ja: ブルガリア語
+  vi: Tiếng Bulgaria
 lang.bn:
   en: Bengali
   ja: ベンガル語
+  vi: Tiếng Bengal
 lang.ca:
   en: Catalan
   ja: カタルーニャ語
+  vi: Tiếng Catalan
 lang.ceb:
   en: Cebuano
   ja: セブアノ語
+  vi: Tiếng Cebuano
 lang.de:
   en: German
   ja: ドイツ語
+  vi: Tiếng Đức
 lang.es:
   en: Spanish
   ja: スペイン語
+  vi: Tiếng Tây Ban Nha
 lang.et:
   en: Estonian
   ja: エストニア語
+  vi: Tiếng Estonia
 lang.eu:
   en: Basque
   ja: バスク語
+  vi: Tiếng Basque
 lang.fa:
   en: Persian
   ja: ペルシア語
+  vi: Tiếng Ba Tư
 lang.fr:
   en: French
   ja: フランス語
+  vi: Tiếng Pháp
 lang.gu:
   en: Gujarati
   ja: グジャラート語
+  vi: Tiếng Gujarati
 lang.he:
   en: Hebrew
   ja: ヘブライ語
+  vi: Tiếng Do Thái
 lang.hi:
   en: Hindi
   ja: ヒンディー語
+  vi: Tiếng Hindi
 lang.hr:
   en: Croatian
   ja: クロアチア語
+  vi: Tiếng Croatia
 lang.hu:
   en: Hungarian
   ja: ハンガリー語
+  vi: Tiếng Hungary
 lang.hy:
   en: Armenian
   ja: アルメニア語
+  vi: Tiếng Armenia
 lang.id:
   en: Indonesian
   ja: インドネシア語
+  vi: Tiếng Indonesia
 lang.it:
   en: Italian
   ja: イタリア語
+  vi: Tiếng Ý
 lang.jv:
   en: Javanese
   ja: ジャワ語
+  vi: Tiếng Java
 lang.ka:
   en: Georgian
   ja: ジョージア語
+  vi: Tiếng Gruzia
 lang.kk:
   en: Kazakh
   ja: カザフ語
+  vi: Tiếng Kazakh
 lang.km:
   en: Khmer
   ja: クメール語
+  vi: Tiếng Khmer
 lang.lt:
   en: Lithuanian
   ja: リトアニア語
+  vi: Tiếng Litva
 lang.lv:
   en: Latvian
   ja: ラトビア語
+  vi: Tiếng Latvia
 lang.ml:
   en: Malayalam
   ja: マラヤーラム語
+  vi: Tiếng Malayalam
 lang.mr:
   en: Marathi
   ja: マラーティー語
+  vi: Tiếng Marathi
 lang.ms:
   en: Malay
   ja: マレー語
+  vi: Tiếng Mã Lai
 lang.my:
   en: Burmese
   ja: ビルマ語
+  vi: Tiếng Miến Điện
 lang.ne:
   en: Nepali
   ja: ネパール語
+  vi: Tiếng Nepal
 lang.nl:
   en: Dutch
   ja: オランダ語
+  vi: Tiếng Hà Lan
 lang.pa:
   en: Punjabi
   ja: パンジャブ語
+  vi: Tiếng Punjabi
 lang.pl:
   en: Polish
   ja: ポーランド語
+  vi: Tiếng Ba Lan
 lang.ru:
   en: Russian
   ja: ロシア語
+  vi: Tiếng Nga
 lang.si:
   en: Sinhala
   ja: シンハラ語
+  vi: Tiếng Sinhala
 lang.sk:
   en: Slovak
   ja: スロバキア語
+  vi: Tiếng Slovakia
 lang.sl:
   en: Slovenian
   ja: スロベニア語
+  vi: Tiếng Slovenia
 lang.sr:
   en: Serbian
   ja: セルビア語
+  vi: Tiếng Serbia
 lang.sw:
   en: Swahili
   ja: スワヒリ語
+  vi: Tiếng Swahili
 lang.ta:
   en: Tamil
   ja: タミル語
+  vi: Tiếng Tamil
 lang.te:
   en: Telugu
   ja: テルグ語
+  vi: Tiếng Telugu
 lang.th:
   en: Thai
   ja: タイ語
+  vi: Tiếng Thái
 lang.tl:
   en: Tagalog
   ja: タガログ語
+  vi: Tiếng Tagalog
 lang.ur:
   en: Urdu
   ja: ウルドゥー語
+  vi: Tiếng Urdu
 lang.uz:
   en: Uzbek
   ja: ウズベク語
+  vi: Tiếng Uzbek
 lang.vi:
   en: Vietnamese
   ja: ベトナム語
+  vi: Tiếng Việt
 
 license.title:
   en: PLaMo Community License
   ja: PLaMo コミュニティライセンス
+  vi: Giấy phép Cộng đồng PLaMo
 license.body:
   en: "The translation models are provided by Preferred Networks, Inc. under the PLaMo Community License. Please read it and agree before downloading a model."
   ja: "翻訳モデルは、Preferred Networks, Inc. により PLaMo コミュニティライセンスで提供されています。モデルをダウンロードする前に、内容を確認して同意してください。"
+  vi: "Các mô hình dịch thuật được cung cấp bởi Preferred Networks, Inc. theo Giấy phép Cộng đồng PLaMo. Vui lòng đọc và đồng ý trước khi tải xuống mô hình."
 license.point_personal:
   en: "• Personal and non-commercial use is free."
   ja: "• 個人・非商用での利用は無料です。"
+  vi: "• Sử dụng cá nhân và phi thương mại là miễn phí."
 license.point_commercial:
   en: "• Commercial use (including use within an organization) requires prior registration, or a separate agreement if annual revenue exceeds ¥1 billion."
   ja: "• 商用利用（組織内での利用を含む）には事前登録が必要です。年間売上が 10 億円を超える場合は別途契約が必要です。"
+  vi: "• Việc sử dụng cho mục đích thương mại (bao gồm cả sử dụng trong nội bộ tổ chức) yêu cầu đăng ký trước, hoặc ký kết thỏa thuận riêng nếu doanh thu hàng năm vượt quá 1 tỷ yên."
 license.point_output:
   en: "• When publishing translations, indicate that they were produced by PLaMo."
   ja: "• 翻訳結果を公開する際は、PLaMo による出力であることを明示してください。"
+  vi: "• Khi công bố các bản dịch, hãy ghi rõ rằng chúng được thực hiện bởi PLaMo."
 license.accept:
   en: I agree
   ja: 同意する
+  vi: Tôi đồng ý
 license.later:
   en: Later
   ja: 後で
+  vi: Sau đó
 
 settings.title:
   en: Settings
   ja: 設定
+  vi: Cài đặt
 settings.language:
   en: Display language
   ja: 表示言語
+  vi: Ngôn ngữ hiển thị
 settings.language_system:
   en: "System (%{lang})"
   ja: "システムに合わせる（%{lang}）"
+  vi: "Hệ thống (%{lang})"
 settings.theme:
   en: Theme
   ja: テーマ
+  vi: Chủ đề
 settings.chunk:
   en: Chunk size
   ja: 分割の大きさ
+  vi: Kích thước mảnh (chunk)
 settings.history:
   en: History
   ja: 履歴の量
+  vi: Lịch sử
 settings.sync_scroll:
   en: Scroll the source and the translation together
   ja: 原文と訳文を連動してスクロール
+  vi: Cuộn cùng nhau cả văn bản nguồn và bản dịch
 settings.browser:
   en: Browser extension
   ja: ブラウザ拡張
+  vi: Tiện ích mở rộng trình duyệt
 settings.browser_not_registered:
   en: Not connected
   ja: 未連携
+  vi: Không kết nối
 settings.browser_registered:
   en: Connected
   ja: 連携済み
+  vi: Đã kết nối
 settings.browser_elsewhere:
   en: "Connected to a copy of the app elsewhere:"
   ja: "別の場所のアプリと連携しています:"
+  vi: "Kết nối với một bản sao của ứng dụng ở nơi khác:"
 settings.browser_reconnect:
   en: Connect this copy
   ja: このアプリと連携する
+  vi: Kết nối bản sao này
 settings.browser_no_host:
   en: The browser host (plamo-translate-host) is not next to the app
   ja: ブラウザ用のホスト（plamo-translate-host）がアプリと同じフォルダにありません
+  vi: Trình duyệt chủ (plamo-translate-host) không nằm cạnh ứng dụng
 settings.browser_register:
   en: Connect
   ja: 連携する
+  vi: Kết nối
 settings.browser_unregister:
   en: Disconnect
   ja: 連携を解除
+  vi: Ngắt kết nối
 settings.browser_open_folder:
   en: Open extension folder
   ja: 拡張機能のフォルダを開く
+  vi: Mở thư mục mở rộng
 settings.browser_error:
   en: "Could not change the connection: %{message}"
   ja: "連携を変更できませんでした: %{message}"
+  vi: "Không thể thay đổi kết nối: %{message}"
 settings.browser_note:
   en: "Connecting lets the PLaMo Translate extension translate in the browser with the model selected here. To install the extension, open chrome://extensions (or edge://extensions), turn on Developer mode, choose \"Load unpacked\", and select the extension folder. Disconnect removes the registration from the browsers (on Windows, from the registry); do this before deleting the app."
   ja: "連携すると、ブラウザの PLaMo Translate 拡張機能が、ここで選んだモデルで翻訳できるようになります。拡張機能は、chrome://extensions（Edge なら edge://extensions）を開いてデベロッパー モードをオンにし、「パッケージ化されていない拡張機能を読み込む」で拡張機能のフォルダを選ぶと入ります。「連携を解除」を押すと、ブラウザへの登録（Windows ではレジストリの登録）を消します。アプリを削除する前に解除してください。"
+  vi: "Kết nối cho phép tiện ích mở rộng PLaMo Translate dịch trong trình duyệt với mô hình được chọn ở đây. Để cài đặt tiện ích mở rộng, hãy mở chrome://extensions (hoặc edge://extensions), bật Chế độ nhà phát triển, chọn \"Tải đã mở gói\" và chọn thư mục tiện ích mở rộng. Ngắt kết nối sẽ xóa đăng ký khỏi trình duyệt (trên Windows, khỏi registry); hãy thực hiện việc này trước khi xóa ứng dụng."
 settings.sync_scroll_note:
   en: "Scrolling one pane scrolls the other to the same place. Moving the caret in one pane selects the corresponding paragraph in the other."
   ja: "片方をスクロールすると、もう片方も同じ箇所までスクロールします。片方でカーソルを動かすと、もう片方で対応する段落を選択します。"
+  vi: "Cuộn một khung sẽ cuộn khung còn lại đến cùng một vị trí. Di chuyển con trỏ trong một khung sẽ chọn đoạn văn tương ứng trong khung còn lại."
 settings.check_updates:
   en: Check for new versions
   ja: 新しい版を確認する
+  vi: Kiểm tra các phiên bản mới
 settings.check_updates_note:
   en: "Asks GitHub at most once a day whether a newer version of the app is out, and shows it in the status bar."
   ja: "アプリの新しい版が出ているかを 1 日に 1 回まで GitHub に問い合わせ、出ていればステータスバーに表示します。"
+  vi: "Hỏi GitHub tối đa một lần mỗi ngày xem có phiên bản mới hơn của ứng dụng hay không, và hiển thị thông tin đó trên thanh trạng thái."
 settings.check_now:
   en: Check now
   ja: 今すぐ確認
+  vi: Kiểm tra ngay
 settings.version:
   en: "Version %{version}"
   ja: "バージョン %{version}"
+  vi: "Phiên bản %{version}"
 settings.update_checking:
   en: Checking…
   ja: 確認しています…
+  vi: Đang kiểm tra…
 settings.update_latest:
   en: "Up to date (the newest release is %{version})"
   ja: "最新です（公開されている最新版は %{version}）"
+  vi: "Đã cập nhật (phiên bản mới nhất là %{version})"
 settings.update_failed:
   en: "Could not check: %{error}"
   ja: "確認できませんでした: %{error}"
+  vi: "Không thể kiểm tra: %{error}"
 update.available:
   en: "Version %{version} is available"
   ja: "新しい版 %{version} があります"
+  vi: "Phiên bản %{version} hiện có sẵn"
 update.open_page:
   en: Open the release page
   ja: リリースのページを開く
+  vi: Mở trang phát hành
 update.title:
   en: "Update to %{version}"
   ja: "%{version} に更新"
+  vi: "Cập nhật lên %{version}"
 update.body:
   en: "Downloads the new version. When it is done, \"Restart to update to %{version}\" in the status bar starts the new version."
   ja: "新しい版をダウンロードします。終わったら、ステータスバーの［再起動して %{version} に更新］を押すと、新しい版になります。"
+  vi: "Tải xuống phiên bản mới. Khi hoàn tất, thông báo \"Khởi động lại để cập nhật lên %{version}\" trên thanh trạng thái sẽ khởi chạy phiên bản mới."
 update.manual:
   en: "This copy was not installed from a release package, so it cannot update itself. Download the new version from the release page."
   ja: "このアプリはリリースのパッケージから入れたものではないため、自動では更新できません。リリースのページから新しい版をダウンロードしてください。"
+  vi: "Bản sao này không được cài đặt từ gói phát hành, nên không thể tự cập nhật. Hãy tải xuống phiên bản mới từ trang phát hành."
 update.last_failed:
   en: "The last attempt failed: %{error}"
   ja: "前回は失敗しました: %{error}"
+  vi: "Lần cố gắng cuối cùng đã thất bại: %{error}"
 update.notes:
   en: See what is new
   ja: 変更点を見る
+  vi: Xem những điểm mới
 update.download:
   en: Download and update
   ja: ダウンロードして更新
+  vi: Tải về và cập nhật
 update.later:
   en: Later
   ja: あとで
+  vi: Sau đó
 update.downloading:
   en: "Downloading %{version}… %{percent}%"
   ja: "%{version} をダウンロードしています… %{percent}%"
+  vi: "Đang tải xuống %{version}… %{percent}%"
 update.restart:
   en: "Restart to update to %{version}"
   ja: "再起動して %{version} に更新"
+  vi: "Khởi động lại để cập nhật lên %{version}"
 update.failed:
   en: "Could not update to %{version}"
   ja: "%{version} に更新できませんでした"
+  vi: "Không thể cập nhật lên %{version}"
 settings.tokens:
   en: "%{count} tokens"
   ja: "%{count} トークン"
+  vi: "%{count} token"
 settings.history_none:
   en: None
   ja: なし
+  vi: Không có
 settings.default:
   en: "%{value} (default)"
   ja: "%{value}（既定）"
+  vi: "%{value} (mặc định)"
 settings.document_note:
   en: "Long texts are split between paragraphs into chunks of at most this size and translated in order, each with up to this much of the preceding text and its translation. Larger chunks make loops and skipped passages more likely."
   ja: "長い文章は、段落の切れ目でこの大きさ以下の塊に分けて順に訳します。各塊には、直前の原文と訳文をこの量まで添えます。塊を大きくすると、繰り返しや訳抜けが起きやすくなります。"
+  vi: "Các văn bản dài được chia thành các mảnh (chunk) trong các đoạn văn với kích thước tối đa là mức này và được dịch theo thứ tự, mỗi đoạn bao gồm tối đa phần văn bản trước đó và bản dịch tương ứng. Các đoạn lớn hơn sẽ khiến các vòng lặp và những đoạn bị bỏ sót dễ xảy ra hơn."
 settings.theme_system:
   en: System
   ja: システムに合わせる
+  vi: Hệ thống
 settings.theme_light:
   en: Light
   ja: ライト
+  vi: Sáng
 settings.theme_dark:
   en: Dark
   ja: ダーク
+  vi: Tối
 settings.ui_scale:
   en: UI size
   ja: 表示の大きさ
+  vi: Kích cỡ UI
 settings.ui_scale_note:
   en: "On top of the display scaling of the OS. For a high-DPI display that the desktop does not scale (some Linux desktops)."
   ja: "OS の表示スケールに上乗せします。高解像度のディスプレイを OS が拡大しない場合（一部の Linux デスクトップ）に使ってください。"
+  vi: "Ngoài việc điều chỉnh tỷ lệ hiển thị của hệ điều hành. Dành cho màn hình có độ phân giải cao mà desktop không điều chỉnh tỷ lệ (một số desktop Linux)."
 settings.double_copy:
   en: Translate when copied twice
   ja: 2 回コピーで翻訳する
+  vi: Dịch khi sao chép hai lần
 settings.double_copy_note:
   en: "Select text in any application and press Ctrl+C twice quickly (⌘C on macOS): this window comes to the front and translates it. Only the clipboard is watched, not the keyboard. To use this with the window closed, also turn on “Keep running when the window is closed”."
   ja: "どのアプリでも、テキストを選んで Ctrl+C（macOS では ⌘C）を素早く 2 回押すと、このウィンドウが前面に出て翻訳します。見るのはクリップボードだけで、キーボードの入力は見ません。ウィンドウを閉じた後も使うには「ウィンドウを閉じても常駐する」もオンにしてください。"
+  vi: "Chọn văn bản trong bất kỳ ứng dụng nào và nhấn Ctrl+C hai lần nhanh (⌘C trên macOS): cửa sổ này sẽ hiện ra ở phía trước và dịch văn bản đó. Chỉ khay nhớ tạm được theo dõi, không bao gồm bàn phím. Để sử dụng tính năng này khi cửa sổ đóng, hãy bật thêm tùy chọn “Tiếp tục chạy khi cửa sổ đóng”."
 settings.double_copy_failed:
   en: "Cannot watch the clipboard: %{message}"
   ja: "クリップボードを監視できません: %{message}"
+  vi: "Không thể theo dõi khay nhớ tạm: %{message}"
 settings.double_copy_no_x11:
   en: "Not available here: watching the clipboard needs X11 (in a Wayland session, Xwayland), and DISPLAY is not set."
   ja: "この環境では使えません。クリップボードを見るには X11（Wayland のセッションでは Xwayland）が必要ですが、DISPLAY が設定されていません。"
+  vi: "Không khả dụng ở đây: việc theo dõi khay nhớ tạm yêu cầu X11 (trong phiên Wayland, Xwayland), và DISPLAY chưa được thiết lập."
 settings.resident:
   en: Keep running when the window is closed
   ja: ウィンドウを閉じても常駐する
+  vi: Tiếp tục chạy khi cửa sổ đóng
 settings.resident_note_windows:
   en: "The icon in the notification area opens the window again, and its menu quits the app (as Ctrl+Q does). The model is released while the window is closed, and loaded again when it opens."
   ja: "通知領域のアイコンでウィンドウを開き直し、そのメニューでアプリを終了します（Ctrl+Q でも終了します）。ウィンドウを閉じている間はモデルをメモリから外し、開くときに読み込み直します。"
+  vi: "Biểu tượng trong vùng thông báo sẽ mở lại cửa sổ, và menu của nó sẽ đóng ứng dụng (tương tự như phím Ctrl+Q). Mô hình được giải phóng trong khi cửa sổ đang đóng, và được tải lại khi cửa sổ mở ra."
 settings.resident_note_macos:
   en: "The app's icon in the Dock opens the window again; ⌘Q quits the app. The model is released while the window is closed, and loaded again when it opens."
   ja: "Dock のアイコンでウィンドウを開き直します。⌘Q でアプリを終了します。ウィンドウを閉じている間はモデルをメモリから外し、開くときに読み込み直します。"
+  vi: "Biểu tượng ứng dụng trong Dock sẽ mở lại cửa sổ; ⌘Q sẽ thoát khỏi ứng dụng. Mô hình được giải phóng khi cửa sổ đóng và được tải lại khi cửa sổ mở ra."
 settings.resident_note_linux:
   en: "Starting the app again opens the window; Ctrl+Q quits the app. The model is released while the window is closed, and loaded again when it opens."
   ja: "アプリをもう一度起動するとウィンドウが開きます。Ctrl+Q でアプリを終了します。ウィンドウを閉じている間はモデルをメモリから外し、開くときに読み込み直します。"
+  vi: "Khởi động lại ứng dụng sẽ mở cửa sổ; nhấn Ctrl+Q để thoát ứng dụng. Mô hình được giải phóng khi cửa sổ đóng và được tải lại khi cửa sổ mở ra."
 tray.open:
   en: Open PLaMo Translate
   ja: PLaMo Translate を開く
+  vi: Mở PLaMo Translate
 tray.quit:
   en: Quit
   ja: 終了
+  vi: Tắt
 
 models.quality_legend:
   en: "Quality (higher is better): Ja↔En = PFTB, multilingual = FLORES+ chrF++ (Ja↔14 languages). In parentheses: difference from the unquantized model."
   ja: "品質（高いほど良い）: 日英 = PFTB、多言語 = FLORES+ chrF++（日本語↔14 言語）。カッコ内は量子化なし（BF16）との差。"
+  vi: "Chất lượng(cao hơn~tốt hơn):Ja↔En = PFTB, đa ngôn ngữ=FLORES+ chrF++ (Ja↔14 ngôn ngữ). Trong ngoặc đơn: mức khác so với không lượng tử hóa." #try to reduce total char length as current window length limitation
 models.quality_source:
   en: Source (model card)
   ja: 出典（モデルカード）
+  vi: Nguồn (thẻ mô hình)
 models.quality_unknown:
   en: No published figures
   ja: 公表値なし
+  vi: Không có số liệu công bố
 models.metric_ja:
   en: Ja↔En
   ja: 日英
+  vi: Nhật↔Anh
 models.metric_multi:
   en: Multilingual
   ja: 多言語
+  vi: Đa ngôn ngữ
 models.bf16_reference:
   en: "Unquantized: Ja↔En %{ja} / multilingual %{multi}"
   ja: "量子化なし: 日英 %{ja} / 多言語 %{multi}"
+  vi: "Không lượng tử hóa: Ja↔En %{ja} / đa ngôn ngữ %{multi}"
 models.size_08b:
   en: Smallest and fastest. Runs well even without a GPU; quality is a step below 2B.
   ja: 最小・最速。GPU なしでも軽快に動きます。品質は 2B より一段下です。
+  vi: Nhỏ nhất và nhanh nhất. Chạy tốt ngay cả khi không có GPU; chất lượng thấp hơn một bậc so với 2B.
 models.size_2b:
   en: Balanced speed and quality. Practical on a CPU, very fast on a GPU.
   ja: 速度と品質のバランス型。CPU でも実用的で、GPU ならとても高速です。
+  vi: Cân bằng giữa tốc độ và chất lượng. Hiệu quả trên CPU, cực nhanh trên GPU.
 models.size_8b:
   en: High quality. A GPU with 8 GB or more is recommended.
   ja: 高品質。8 GB 以上の GPU を推奨します。
+  vi: Chất lượng cao. Nên sử dụng GPU có dung lượng 8 GB trở lên.
 models.size_31b:
   en: Best quality. Needs about 20 GB of memory at Q4_K_M; slow without a large GPU.
   ja: 最高品質。Q4_K_M で約 20 GB のメモリが必要で、大容量の GPU がないと低速です。
+  vi: Chất lượng tốt nhất. Cần khoảng 20 GB bộ nhớ tại Q4_K_M; chạy chậm nếu không có GPU mạnh.
 models.size_other:
   en: Newly published size.
   ja: 新しく公開されたサイズです。
+  vi: Kích thước mới công bố.
 models.quant_q4km:
   en: Recommended. Practically the same quality as unquantized.
   ja: おすすめ。量子化なしとほぼ同等の品質です。
+  vi: Khuyên dùng. Chất lượng gần như tương đương với không lượng tử hóa.
 models.quant_q40:
   en: Slightly smaller; tuned for phones. Multilingual quality drops a little.
   ja: やや小さく、スマートフォン向けに最適化。多言語の品質が少し下がります。
+  vi: Nhỏ hơn một chút; được tối ưu hóa cho điện thoại. Chất lượng đa ngôn ngữ giảm nhẹ.
 models.quant_q3km:
   en: Smaller, with a small quality loss.
   ja: 小さめ。品質はわずかに下がります。
+  vi: Nhỏ hơn, với mức độ giảm chất lượng nhẹ.
 models.quant_q2k:
   en: Smallest, with a noticeable quality loss.
   ja: 最小。品質の低下がはっきり出ます。
+  vi: Nhỏ nhất, với sự sụt giảm chất lượng rõ rệt.
 models.quant_q80:
   en: Larger, nearly lossless.
   ja: 大きめ。ほぼ劣化なし。
+  vi: Lớn hơn, gần như không sụt giảm.
 models.catalog_checking:
   en: Checking Hugging Face for new models…
   ja: Hugging Face で新しいモデルを確認中…
+  vi: Đang kiểm tra Hugging Face để tìm các mô hình mới…
 models.catalog_up_to_date:
   en: The list is up to date.
   ja: 一覧は最新です。
+  vi: Danh sách đã được cập nhật.
 models.catalog_updated:
   en: "Found %{count} new or updated files."
   ja: "新しいファイルを %{count} 件見つけました。"
+  vi: "Tìm thấy %{count} tệp mới hoặc đã cập nhật."
 models.catalog_failed:
   en: "Could not check for new models (%{message}). Showing the known list."
   ja: "新しいモデルを確認できませんでした（%{message}）。既知の一覧を表示しています。"
+  vi: "Không thể kiểm tra các mô hình mới (%{message}). Hiển thị danh sách đã biết."
 models.catalog_refresh:
   en: Check again
   ja: 再確認
+  vi: Kiểm tra lại
+
+files.text_tab:
+  en: "Text"
+  ja: "テキスト"
+  vi: "Văn bản"
+
+files.file_tab:
+  en: "Files"
+  ja: "ファイル"
+  vi: "Tệp"
+
+files.drop_prompt:
+  en: "Drop a file here"
+  ja: "ここにファイルをドロップ"
+  vi: "Kéo tệp vào đây"
+
+files.history_title:
+  en: "File translations"
+  ja: "ファイル翻訳一覧"
+  vi: "Bản dịch tệp"
+
+files.filename:
+  en: "File name"
+  ja: "ファイル名"
+  vi: "Tên tệp"
+
+files.history_target:
+  en: "Target"
+  ja: "翻訳先"
+  vi: "Mục tiêu"
+
+files.history_exported:
+  en: "Saved to %{path}"
+  ja: "%{path} に保存しました"
+  vi: "Lưu vào %{path}"
+
+files.history_missing:
+  en: "The saved translation could not be found."
+  ja: "保存された訳文が見つかりませんでした。"
+  vi: "Không tìm thấy bản dịch đã lưu."
+
+files.history_delete_title:
+  en: "Delete saved file translations?"
+  ja: "保存された訳文を履歴から削除しますか？"
+  vi: "Xóa các tệp bản dịch đã lưu?"
+
+files.history_delete_body:
+  en: "Remove %{count} result(s) from local history. Exported copies are kept."
+  ja: "ローカル履歴から %{count} 件の訳文を削除します。書き出したコピーは残ります。"
+  vi: "Xóa %{count} kết quả khỏi lịch sử cục bộ. Các bản sao đã xuất sẽ được giữ lại."
+
+files.history_delete:
+  en: "Delete"
+  ja: "削除"
+  vi: "Xóa"
+
+files.history_clear:
+  en: "Clear history…"
+  ja: "履歴を消去…"
+  vi: "Xoá lịch sử…"
+
+files.history_failed:
+  en: "Could not keep this result in history. Use Save as… to keep a copy. %{error}"
+  ja: "履歴に保存できませんでした。「名前を付けて保存」で訳文を保存できます。%{error}"
+  vi: "Không thể lưu kết quả này vào lịch sử. Hãy sử dụng Lưu dưới dạng… để lưu một bản sao. %{error}"
+
+files.choose:
+  en: "Choose a file…"
+  ja: "ファイルを選ぶ…"
+  vi: "Chọn tệp…"
+
+files.one_file:
+  en: "Choose one file at a time."
+  ja: "ファイルは1件ずつ選んでください。"
+  vi: "Chọn một tệp tại một thời điểm."
+
+files.empty:
+  en: "No translatable text was found."
+  ja: "翻訳できる本文がありません。"
+  vi: "Không tìm thấy văn bản nào có thể dịch."
+
+files.encoding:
+  en: "%{encoding} input · Saves as UTF-8 without BOM"
+  ja: "%{encoding}で読み込み · BOMなしUTF-8で保存"
+  vi: "%{encoding} đầu vào · Lưu dưới định dạng UTF-8 không có BOM"
+
+files.starting:
+  en: "Preparing translation…"
+  ja: "翻訳を準備中…"
+  vi: "Đang chuẩn bị dịch…"
+
+files.progress:
+  en: "Translating · %{percent}%"
+  ja: "翻訳中 · %{percent}%"
+  vi: "Đang dịch · %{percent}%"
+
+files.progress_label:
+  en: "Translation progress"
+  ja: "翻訳の進捗"
+  vi: "Tiến độ dịch"
+
+files.done:
+  en: "Completed"
+  ja: "完了"
+  vi: "Hoàn tất"
+
+files.translate_file:
+  en: "Translate a file…"
+  ja: "ファイルを翻訳…"
+  vi: "Dịch tệp…"
+
+files.status:
+  en: "Status"
+  ja: "ステータス"
+  vi: "Trạng thái"
+
+files.ready:
+  en: "Ready"
+  ja: "準備完了"
+  vi: "Sẵn sàng"
+
+files.unchanged:
+  en: "No changes"
+  ja: "変更なし"
+  vi: "Không có thay đổi"
+
+files.needs_review:
+  en: "Review needed"
+  ja: "要確認"
+  vi: "Cần xem xét lại"
+
+files.save:
+  en: "Save as…"
+  ja: "名前を付けて保存…"
+  vi: "Lưu dưới dạng…"
+
+files.open_saved:
+  en: "Open translation"
+  ja: "訳文を開く"
+  vi: "Mở bản dịch"
+
+files.working:
+  en: "Reading or saving file…"
+  ja: "ファイルを読み込み・保存しています…"
+  vi: "Đang đọc hoặc lưu tệp…"
+
+files.cancelled:
+  en: "Cancelled. No output file was saved. You can translate again."
+  ja: "中止しました。出力ファイルは保存していません。再実行できます。"
+  vi: "Hủy. Không có tệp đầu ra nào được lưu. Bạn có thể dịch lại."
+
+files.translation_failed:
+  en: "Translation failed. No output was saved. Check the model and retry."
+  ja: "翻訳に失敗しました。モデルを確認して再実行してください。出力は保存していません。"
+  vi: "Dịch thuật thất bại. Không có kết quả nào được lưu lại. Hãy kiểm tra mô hình và thử lại."
+
+files.error:
+  en: "File operation failed: %{error}"
+  ja: "ファイル処理に失敗しました：%{error}"
+  vi: "Thao tác tệp thất bại: %{error}"
+
+files.picker_failed:
+  en: "Could not open the file picker."
+  ja: "ファイル選択画面を開けませんでした。"
+  vi: "Không thể mở trình chọn tệp."
+
+files.close_title:
+  en: "A file operation is running"
+  ja: "ファイルを処理しています"
+  vi: "Một thao tác tệp đang chạy"
+
+files.close_body:
+  en: "Keep the window open to continue, or stop and close it. Unsaved translations will be discarded."
+  ja: "続行する場合はウィンドウを開いたままにします。中止して閉じると、未保存の訳文は破棄されます。"
+  vi: "Hãy giữ cửa sổ mở để tiếp tục, hoặc dừng lại và đóng cửa sổ. Các bản dịch chưa lưu sẽ bị hủy."
+
+files.discard_title:
+  en: "The translation has not been saved"
+  ja: "訳文は保存されていません"
+  vi: "Bản dịch chưa được lưu"
+
+files.discard_body:
+  en: "Continuing discards the finished translation. Keep it to save it first."
+  ja: "続けると、完了した訳文は破棄されます。保存する場合は「戻る」を選んでください。"
+  vi: "Tiếp tục sẽ xóa bản dịch đã hoàn tất. Hãy giữ lại để lưu trước."
+
+files.discard_keep:
+  en: "Go back"
+  ja: "戻る"
+  vi: "Quay lại"
+
+files.discard_confirm:
+  en: "Discard"
+  ja: "破棄する"
+  vi: "Loại bỏ"
+
+files.continue:
+  en: "Continue"
+  ja: "続行"
+  vi: "Tiếp tục"
+
+files.cancel_close:
+  en: "Stop and close"
+  ja: "中止して閉じる"
+  vi: "Dừng và đóng"
+
+files.wait_for_io:
+  en: "Please finish the file dialog or wait for reading/saving to finish before closing."
+  ja: "ファイル選択・保存ダイアログを閉じ、読み込み・保存が完了してから終了してください。"
+  vi: "Vui lòng hoàn tất hộp thoại tệp hoặc đợi quá trình đọc/lưu kết thúc trước khi đóng."
+
+files.text_deferred:
+  en: "A file is being translated. Text translation will run afterwards using your latest input."
+  ja: "ファイルを翻訳中です。テキスト翻訳は、完了後に最新の入力で実行します。"
+  vi: "Một tệp đang được dịch. Việc dịch văn bản sẽ diễn ra sau đó bằng nội dung nhập vào mới nhất của bạn."
+
+files.no_changes:
+  en: "No translation to save. Check the source file and target language."
+  ja: "保存できる訳文がありません。元のファイルと翻訳先の言語を確認してください。"
+  vi: "Không có bản dịch nào để lưu. Hãy kiểm tra tệp nguồn và ngôn ngữ đích."
+
+files.partial_translation:
+  en: "Some content was kept in the original language."
+  ja: "一部は原文のままです。"
+  vi: "Một số nội dung được giữ nguyên bằng ngôn ngữ gốc."
+
+files.update_toc:
+  en: "Update the table of contents in Word."
+  ja: "Wordで目次を更新してください。"
+  vi: "Cập nhật mục lục trong Word."
+
+files.check_slides:
+  en: "Check for text that runs off the slide or out of its text box in PowerPoint."
+  ja: "PowerPointで文字が枠からはみ出していないか確認してください。"
+  vi: "Kiểm tra xem có văn bản nào chạy ngoài slide hoặc nằm ngoài khung văn bản trong PowerPoint hay không."
+
+files.machine_translation:
+  en: "Before sharing, review key details such as numbers and conditions."
+  ja: "共有前に、数値や条件などの重要な箇所をご確認ください。"
+  vi: "Trước khi chia sẻ, hãy xem lại các chi tiết quan trọng như con số và điều kiện."
+
+files.check_word:
+  en: "Review the layout in Word, including text boxes, tables, and page breaks."
+  ja: "Wordでテキストボックス、表、改ページなどのレイアウトをご確認ください。"
+  vi: "Kiểm tra bố cục trong Word, bao gồm các ô văn bản, bảng và ngắt trang."
+
+files.show_review:
+  en: "Show review details"
+  ja: "確認の詳細を表示"
+  vi: "Hiển thị chi tiết đánh giá"
+
+files.slide:
+  en: "Slide %{number}"
+  ja: "スライド%{number}"
+  vi: "Trang trình bày %{number}"
+
+files.notes:
+  en: "Notes %{number}"
+  ja: "ノート%{number}"
+  vi: "Ghi chú %{number}"
+
+files.header:
+  en: "Header %{number}"
+  ja: "ヘッダー%{number}"
+  vi: "Tiêu đề %{number}"
+
+files.footer:
+  en: "Footer %{number}"
+  ja: "フッター%{number}"
+  vi: "Chân trang %{number}"
+
+files.body:
+  en: "Document body"
+  ja: "本文"
+  vi: "Nội dung tài liệu"
+
+files.footnotes:
+  en: "Footnotes"
+  ja: "脚注"
+  vi: "Chú thích chân trang"
+
+files.endnotes:
+  en: "Endnotes"
+  ja: "文末脚注"
+  vi: "Chú thích cuối tập"
+
+files.other_part:
+  en: "%{name}"
+  ja: "%{name}"
+  vi: "%{name}"
+
+files.paragraph_location:
+  en: "%{part}, paragraph %{number}"
+  ja: "%{part}・段落%{number}"
+  vi: "%{part}, đoạn %{number}"
+
+files.retained_at:
+  en: "Source retained: %{location}"
+  ja: "原文保持：%{location}"
+  vi: "Nguồn được giữ: %{location}"
+
+files.applied_at:
+  en: "Translation applied: %{location}"
+  ja: "訳文適用：%{location}"
+  vi: "Bản dịch đã áp dụng: %{location}"
+
+files.check_at:
+  en: "Review: %{location}"
+  ja: "要確認：%{location}"
+  vi: "Xem xét: %{location}"
+
+files.frame_review:
+  en: "Review text fit: %{location}, frame %{number}"
+  ja: "文字の収まりを確認：%{location}・枠%{number}"
+  vi: "Xem lại phù hợp độ dài văn bản: %{location}, khung %{number}"
+
+files.retained_line:
+  en: "Source retained: line %{number}"
+  ja: "原文保持：%{number}行"
+  vi: "Giữ nguồn: dòng %{number}"
+
+files.applied_line:
+  en: "Translation applied: line %{number}"
+  ja: "訳文適用：%{number}行"
+  vi: "Bản dịch đã áp dụng: dòng %{number}"

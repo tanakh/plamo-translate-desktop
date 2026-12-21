@@ -161,6 +161,7 @@ pub fn target_choices() -> Vec<Choice<TargetChoice>> {
 pub fn ui_language_choices() -> Vec<Choice<UiLanguage>> {
     let system = match crate::settings::system_locale() {
         "ja" => "日本語",
+        "vi" => "Tiếng Việt",
         _ => "English",
     };
     vec![
@@ -171,6 +172,7 @@ pub fn ui_language_choices() -> Vec<Choice<UiLanguage>> {
         ),
         Choice::new(UiLanguage::English, "English".to_owned(), &[]),
         Choice::new(UiLanguage::Japanese, "日本語".to_owned(), &[]),
+        Choice::new(UiLanguage::Vietnamese, "Tiếng Việt".to_owned(), &[]),
     ]
 }
 
@@ -331,7 +333,7 @@ mod tests {
     #[test]
     fn every_language_has_a_localized_name() {
         let _locale = LOCALE.lock().unwrap_or_else(|e| e.into_inner());
-        for locale in ["en", "ja"] {
+        for locale in ["en", "ja", "vi"] {
             rust_i18n::set_locale(locale);
             for l in LANGUAGES {
                 let key = format!("lang.{}", l.code.replace('-', "_"));

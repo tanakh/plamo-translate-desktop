@@ -44,6 +44,17 @@ pub fn data_file(name: &str) -> PathBuf {
     data_dir().map_or_else(|| PathBuf::from(name), |dir| dir.join(name))
 }
 
+/// Initial location for exporting a copy from file history.
+pub fn file_export_dir() -> PathBuf {
+    directories::UserDirs::new()
+        .map(|dirs| {
+            dirs.download_dir()
+                .unwrap_or_else(|| dirs.home_dir())
+                .to_path_buf()
+        })
+        .unwrap_or_else(|| data_file(""))
+}
+
 /// Where the settings are saved.
 pub fn settings_path() -> Option<PathBuf> {
     project_dirs().map(|dirs| dirs.config_dir().join("settings.json"))
@@ -163,6 +174,7 @@ pub enum UiLanguage {
     System,
     English,
     Japanese,
+    Vietnamese,
 }
 
 impl UiLanguage {
@@ -177,6 +189,7 @@ impl UiLanguage {
         match self {
             Self::English => "en",
             Self::Japanese => "ja",
+            Self::Vietnamese => "vi",
             Self::System => system_locale(),
         }
     }
@@ -195,6 +208,8 @@ fn supported_locale(requested: &str) -> Option<&'static str> {
         Some("ja")
     } else if requested.starts_with("en") {
         Some("en")
+    } else if requested.starts_with("vi") {
+        Some("vi")
     } else {
         None
     }
@@ -363,6 +378,8 @@ mod tests {
         assert_eq!(s.ui_language, super::UiLanguage::System);
         let s: Settings = serde_json::from_str(r#"{"ui_language":"japanese"}"#).unwrap();
         assert_eq!(s.ui_language, super::UiLanguage::Japanese);
+        let s: Settings = serde_json::from_str(r#"{"ui_language":"vietnamese"}"#).unwrap();
+        assert_eq!(s.ui_language, super::UiLanguage::Vietnamese);
         assert_eq!(s.theme, super::ThemeSetting::System);
         let s: Settings = serde_json::from_str(r#"{"theme":"dark"}"#).unwrap();
         assert_eq!(s.theme, super::ThemeSetting::Dark);

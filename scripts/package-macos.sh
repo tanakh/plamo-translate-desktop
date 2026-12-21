@@ -137,7 +137,7 @@ codesign --force $sign_options --sign "$identity" "$app/Contents/MacOS/plamo-tra
 codesign --force $sign_options --sign "$identity" "$app"
 codesign --verify --strict --verbose=2 "$app"
 
-cp README.md README.ja.md LICENSE-MIT LICENSE-APACHE THIRD-PARTY-NOTICES.txt "$dist/"
+cp README.md README.ja.md README.vi.md LICENSE-MIT LICENSE-APACHE THIRD-PARTY-NOTICES.txt "$dist/"
 ln -s /Applications "$dist/Applications"
 ls -l "$dist" "$app/Contents/MacOS"
 

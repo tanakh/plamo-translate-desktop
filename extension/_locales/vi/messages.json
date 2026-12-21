@@ -1,0 +1,817 @@
+{
+  "name": {
+    "message": "PLaMo Translate"
+  },
+  "locale": {
+    "message": "vi",
+    "description": "This locale's folder in _locales; the extension uses it to tell which locale the browser picked."
+  },
+  "description": {
+    "message": "Dịch văn bản và trang web với PLaMo 3 Translate trên máy tính này: thông qua PLaMo Translate Desktop, hoặc ngay trên trình duyệt."
+  },
+  "menuTranslate": {
+    "message": "Dịch với PLaMo"
+  },
+  "translate": {
+    "message": "Dịch"
+  },
+  "stop": {
+    "message": "Dừng"
+  },
+  "copy": {
+    "message": "Sao chép"
+  },
+  "copied": {
+    "message": "Đã sao chép"
+  },
+  "sourcePlaceholder": {
+    "message": "Văn bản cần dịch. Chọn văn bản trên trang và chọn \"Dịch bằng PLaMo\" từ menu ngữ cảnh, hoặc nhập hoặc dán vào đây (Ctrl+Enter để dịch)."
+  },
+  "builtWith": {
+    "message": "Được xây dựng với PLaMo"
+  },
+  "translatingInto": {
+    "message": "Đang dịch sang $LANG$…",
+    "placeholders": {
+      "lang": {
+        "content": "$1"
+      }
+    }
+  },
+  "done": {
+    "message": "Hoàn tất · $TOKENS$ token",
+    "placeholders": {
+      "tokens": {
+        "content": "$1"
+      }
+    }
+  },
+  "doneCut": {
+    "message": "Hoàn tất · $COUNT$ đoạn văn bị lặp lại liên tục và được cắt bỏ",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "doneKept": {
+    "message": "Hoàn tất · đã dịch trước đây"
+  },
+  "stopped": {
+    "message": "Đã dừng"
+  },
+  "statusLoading": {
+    "message": "Đang tải $MODEL$…",
+    "placeholders": {
+      "model": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusNoModel": {
+    "message": "Chưa chọn mô hình"
+  },
+  "statusError": {
+    "message": "Lỗi"
+  },
+  "statusDisconnected": {
+    "message": "Không kết nối"
+  },
+  "noticeSetup": {
+    "message": "Không thể kết nối với PLaMo Translate Desktop. Hãy mở ứng dụng, vào Cài đặt (biểu tượng bánh răng trên thanh trạng thái) và chọn \"Kết nối\" trong mục Tiện ích mở rộng trình duyệt. Sau đó, tải lại bảng điều khiển này."
+  },
+  "noticeDisconnected": {
+    "message": "Kết nối với PLaMo Translate Desktop đã kết thúc: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorNoModel": {
+    "message": "Chưa chọn mô hình. Hãy chọn và tải về một từ PLaMo Translate Desktop (nút mô hình ở thanh trạng thái)."
+  },
+  "errorModelMissing": {
+    "message": "Tệp mô hình được chọn bị mất. Vui lòng chọn lại mô hình trong PLaMo Translate Desktop."
+  },
+  "errorFailed": {
+    "message": "Dịch không thành công: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "style_default": {
+    "message": "Phong cách: bất kỳ"
+  },
+  "style_polite": {
+    "message": "Phong cách: lịch sự (です・ます)"
+  },
+  "style_plain": {
+    "message": "Phong cách: đơn giản (だ・である)"
+  },
+  "lang_auto": {
+    "message": "Tiếng Nhật ⇄ Tiếng Anh (tự động)"
+  },
+  "lang_ja": {
+    "message": "Tiếng Nhật"
+  },
+  "lang_en": {
+    "message": "Tiếng Anh"
+  },
+  "lang_zh_hans": {
+    "message": "Tiếng Trung (Giản thể)"
+  },
+  "lang_zh_hant": {
+    "message": "Tiếng Trung (Phồn thể)"
+  },
+  "lang_ko": {
+    "message": "Tiếng Hàn"
+  },
+  "lang_fr": {
+    "message": "Tiếng Pháp"
+  },
+  "lang_de": {
+    "message": "Tiếng Đức"
+  },
+  "lang_es": {
+    "message": "Tiếng Tây Ban Nha"
+  },
+  "lang_it": {
+    "message": "Tiếng Ý"
+  },
+  "lang_ru": {
+    "message": "Tiếng Nga"
+  },
+  "lang_vi": {
+    "message": "Tiếng Việt"
+  },
+  "lang_th": {
+    "message": "Tiếng Thái"
+  },
+  "lang_id": {
+    "message": "Tiếng Indonesia"
+  },
+  "settings": {
+    "message": "Cài đặt"
+  },
+  "model": {
+    "message": "Mô hình"
+  },
+  "device": {
+    "message": "Thiết bị"
+  },
+  "followApp": {
+    "message": "Giống như ứng dụng ($WHAT$)",
+    "placeholders": {
+      "what": {
+        "content": "$1"
+      }
+    }
+  },
+  "deviceAuto": {
+    "message": "Tự động"
+  },
+  "none": {
+    "message": "không có"
+  },
+  "settingsHint": {
+    "message": "Các mô hình đã tải về được liệt kê; tải những cái khác từ PLaMo Translate Desktop. Việc thay đổi các mô hình này sẽ không làm thay đổi lựa chọn của chính ứng dụng."
+  },
+  "release": {
+    "message": "Giải phóng"
+  },
+  "releaseTitle": {
+    "message": "Kết thúc kết nối với PLaMo Translate Desktop và giải phóng bộ nhớ của mô hình. Bản dịch tiếp theo sẽ tải lại mô hình này."
+  },
+  "statusReleased": {
+    "message": "Đã giải phóng"
+  },
+  "menuTranslatePage": {
+    "message": "Dịch trang này bằng PLaMo"
+  },
+  "commandTranslateSelection": {
+    "message": "Dịch văn bản được chọn"
+  },
+  "commandOpenPanel": {
+    "message": "Mở bảng điều khiển"
+  },
+  "shortcuts": {
+    "message": "Phím tắt"
+  },
+  "shortcutsChange": {
+    "message": "Thiết lập trong trình duyệt"
+  },
+  "shortcutsChangeTitle": {
+    "message": "Mở trang của trình duyệt dành cho các phím tắt của tiện ích mở rộng, nơi các phím được thiết lập. Trình duyệt không cho phép tiện ích mở rộng thiết lập chúng."
+  },
+  "shortcutNone": {
+    "message": "Chưa thiết lập"
+  },
+  "translatePage": {
+    "message": "Dịch trang này"
+  },
+  "translatePageTitle": {
+    "message": "Dịch trang hiện tại trong tab đang sử dụng. Nhấp chuột phải vào trang và chọn \"Dịch trang này bằng PLaMo\"."
+  },
+  "pageMode": {
+    "message": "Trang"
+  },
+  "pageMode_replace": {
+    "message": "Thay thế văn bản"
+  },
+  "pageMode_below": {
+    "message": "Hiển thị bản gốc bên dưới"
+  },
+  "uiLanguage": {
+    "message": "Ngôn ngữ hiển thị"
+  },
+  "uiLanguageAuto": {
+    "message": "Giống như trình duyệt ($LANG$)",
+    "placeholders": {
+      "lang": {
+        "content": "$1"
+      }
+    }
+  },
+  "pageNotAllowed": {
+    "message": "Tiện ích mở rộng hiện chưa được phép đọc trang này. Để dịch trang, hãy thực hiện một trong các:\n• Nhấp chuột phải vào trang và chọn \"Dịch trang này bằng PLaMo\" (tùy chọn này sẽ hiệu lực cho đến khi tab chuyển sang trang web khác).\n• Cho phép tiện ích mở rộng trên tất cả các trang web bằng nút bên dưới (khi đó nút trên bảng điều khiển sẽ hoạt động trên mọi trang)."
+  },
+  "allowAllSites": {
+    "message": "Cho phép trên tất cả các trang web"
+  },
+  "pageCannotTranslate": {
+    "message": "Trang này không thể dịch được: trình duyệt không cho phép các tiện ích mở rộng chạy trên trang này (các trang trình duyệt, kho tiện ích mở rộng, trang lỗi và các trang tương tự)."
+  },
+  "statusReleasedIdle": {
+    "message": "Đã giải phóng (không sử dụng trong 5 phút)"
+  },
+  "pageProgress": {
+    "message": "Đang dịch… $DONE$ / $TOTAL$",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "pageDone": {
+    "message": "Đã dịch $COUNT$ đoạn văn",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "pageStopped": {
+    "message": "Đã dừng"
+  },
+  "pageRestored": {
+    "message": "Đã khôi phục bản gốc"
+  },
+  "pageUndo": {
+    "message": "Khôi phục"
+  },
+  "pageClose": {
+    "message": "Đóng và ngừng dịch trang này"
+  },
+  "pageError": {
+    "message": "Dịch không thành công: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "pageNothing": {
+    "message": "Không có gì để dịch"
+  },
+  "pdfOriginal": {
+    "message": "Bản gốc"
+  },
+  "pdfOpenSource": {
+    "message": "Mở PDF"
+  },
+  "pdfLoading": {
+    "message": "Đang đọc PDF…"
+  },
+  "pdfLoadFailed": {
+    "message": "Không thể đọc PDF: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "pdfFileAccess": {
+    "message": "Để đọc PDF trên máy tính này, hãy bật \"Cho phép truy cập URL tập tin\" trong phần chi tiết của tiện ích mở rộng, sau đó dịch PDF một lần nữa (cài đặt này sẽ khởi động lại tiện ích mở rộng, khiến tab này đóng lại)."
+  },
+  "pdfOpenDetails": {
+    "message": "Mở chi tiết tiện ích mở rộng"
+  },
+  "pdfNeedsAccess": {
+    "message": "Để đọc PDF này, tiện ích mở rộng cần quyền truy cập vào $HOST$.",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "pdfAllow": {
+    "message": "Cho phép truy cập vào $HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "pdfNeedsFiles": {
+    "message": "Để đọc PDF này, tiện ích mở rộng cần quyền truy cập vào các tập tin trên máy tính này."
+  },
+  "pdfAllowFiles": {
+    "message": "Cho phép truy cập vào các tập tin"
+  },
+  "pdfPages": {
+    "message": "$COUNT$ trang",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "pdfNoText": {
+    "message": "PDF này không có văn bản: các trang của nó có vẻ là hình ảnh, chẳng hạn như bản quét. Chỉ những PDF có văn bản mới có thể dịch được."
+  },
+  "pdfAgain": {
+    "message": "Dịch lại"
+  },
+  "pdfAgainHint": {
+    "message": "Bỏ qua các bản dịch và dịch PDF lại từ đầu."
+  },
+  "pdfSave": {
+    "message": "Lưu dưới dạng PDF"
+  },
+  "pdfSaveHint": {
+    "message": "Mở hộp thoại in của trình duyệt: chọn \"Lưu dưới dạng PDF\" như là mục tiêu."
+  },
+  "pdfSaveUnfinished": {
+    "message": "Bản dịch chưa hoàn tất. Các đoạn chưa được dịch sẽ được lưu nguyên như trong bản gốc. Lưu ngay?"
+  },
+  "pdfPreparing": {
+    "message": "Đang chuẩn bị trang $PAGE$ trong số $COUNT$…",
+    "placeholders": {
+      "page": {
+        "content": "$1"
+      },
+      "count": {
+        "content": "$2"
+      }
+    }
+  },
+  "pageResume": {
+    "message": "Tiếp tục"
+  },
+  "statusReleasedDetail": {
+    "message": "Mô hình được tải lại vào lần dịch tiếp theo."
+  },
+  "lang_ja_easy": {
+    "message": "Tiếng Nhật đơn giản (thử nghiệm)"
+  },
+  "lang_ar": {
+    "message": "Tiếng Ả Rập"
+  },
+  "lang_az": {
+    "message": "Tiếng Azerbaijan"
+  },
+  "lang_be": {
+    "message": "Tiếng Belarus"
+  },
+  "lang_bg": {
+    "message": "Tiếng Bulgaria"
+  },
+  "lang_bn": {
+    "message": "Tiếng Bengal"
+  },
+  "lang_ca": {
+    "message": "Tiếng Catalan"
+  },
+  "lang_ceb": {
+    "message": "Tiếng Cebuano"
+  },
+  "lang_et": {
+    "message": "Tiếng Estonia"
+  },
+  "lang_eu": {
+    "message": "Tiếng Basque"
+  },
+  "lang_fa": {
+    "message": "Tiếng Ba Tư"
+  },
+  "lang_gu": {
+    "message": "Tiếng Gujarati"
+  },
+  "lang_he": {
+    "message": "Tiếng Do Thái"
+  },
+  "lang_hi": {
+    "message": "Tiếng Hindi"
+  },
+  "lang_hr": {
+    "message": "Tiếng Croatia"
+  },
+  "lang_hu": {
+    "message": "Tiếng Hungary"
+  },
+  "lang_hy": {
+    "message": "Tiếng Armenia"
+  },
+  "lang_jv": {
+    "message": "Tiếng Java"
+  },
+  "lang_ka": {
+    "message": "Tiếng Gruzia"
+  },
+  "lang_kk": {
+    "message": "Tiếng Kazakh"
+  },
+  "lang_km": {
+    "message": "Tiếng Khmer"
+  },
+  "lang_lt": {
+    "message": "Tiếng Litva"
+  },
+  "lang_lv": {
+    "message": "Tiếng Latvia"
+  },
+  "lang_ml": {
+    "message": "Tiếng Malayalam"
+  },
+  "lang_mr": {
+    "message": "Tiếng Marathi"
+  },
+  "lang_ms": {
+    "message": "Tiếng Mã Lai"
+  },
+  "lang_my": {
+    "message": "Tiếng Miến Điện"
+  },
+  "lang_ne": {
+    "message": "Tiếng Nepal"
+  },
+  "lang_nl": {
+    "message": "Tiếng Hà Lan"
+  },
+  "lang_pa": {
+    "message": "Tiếng Punjabi"
+  },
+  "lang_pl": {
+    "message": "Tiếng Ba Lan"
+  },
+  "lang_si": {
+    "message": "Tiếng Sinhala"
+  },
+  "lang_sk": {
+    "message": "Tiếng Slovakia"
+  },
+  "lang_sl": {
+    "message": "Tiếng Slovenia"
+  },
+  "lang_sr": {
+    "message": "Tiếng Serbia"
+  },
+  "lang_sw": {
+    "message": "Tiếng Swahili"
+  },
+  "lang_ta": {
+    "message": "Tiếng Tamil"
+  },
+  "lang_te": {
+    "message": "Tiếng Telugu"
+  },
+  "lang_tl": {
+    "message": "Tiếng Tagalog"
+  },
+  "lang_ur": {
+    "message": "Tiếng Urdu"
+  },
+  "lang_uz": {
+    "message": "Tiếng Uzbek"
+  },
+  "pageStoppedForOther": {
+    "message": "Dừng lại: một trang khác đang được dịch"
+  },
+  "engine": {
+    "message": "Động cơ"
+  },
+  "engineAuto": {
+    "message": "Tự động (ứng dụng khi kết nối)"
+  },
+  "engineApp": {
+    "message": "PLaMo Translate Desktop"
+  },
+  "engineBrowser": {
+    "message": "Từ trình duyệt"
+  },
+  "settingsHintBrowser": {
+    "message": "Từ trình duyệt, việc dịch chạy trên máy tính này bằng WebAssembly hoặc WebGPU, không cần ứng dụng. Các mô hình lên đến 2B có thể vừa; những cái lớn hơn thì cần ứng dụng."
+  },
+  "modelAuto": {
+    "message": "Tự động ($WHAT$)",
+    "placeholders": {
+      "what": {
+        "content": "$1"
+      }
+    }
+  },
+  "notDownloaded": {
+    "message": "chưa tải về"
+  },
+  "download": {
+    "message": "Tải về"
+  },
+  "downloading": {
+    "message": "Đang tải xuống… $PERCENT$%",
+    "placeholders": {
+      "percent": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteModel": {
+    "message": "Xóa"
+  },
+  "updateModel": {
+    "message": "Cập nhật"
+  },
+  "newerVersion": {
+    "message": "Phiên bản mới hơn đã ra ($DATE$)",
+    "placeholders": {
+      "date": {
+        "content": "$1"
+      }
+    }
+  },
+  "downloadFailed": {
+    "message": "Tải xuống lỗi: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "licenseNotice": {
+    "message": "Các mô hình này tuân theo Giấy phép Cộng đồng PLaMo: sử dụng cá nhân và phi thương mại là miễn phí, còn sử dụng thương mại yêu cầu đăng ký. Việc tải xuống mô hình đồng nghĩa với chấp nhận giấy phép."
+  },
+  "licenseRead": {
+    "message": "Đọc giấy phép"
+  },
+  "licenseUrl": {
+    "message": "https://plamo.preferredai.jp/info/plamo-community-license-en",
+    "description": "The license in the display language."
+  },
+  "licenseAccept": {
+    "message": "Chấp nhận và tải về"
+  },
+  "deviceAutoMeasured": {
+    "message": "Tự động (đo lường khi sử dụng lần đầu)"
+  },
+  "statusMeasuring": {
+    "message": "Đo CPU và GPU (chỉ dùng lần đầu)…"
+  },
+  "statusInBrowser": {
+    "message": "Từ trình duyệt · $WHAT$",
+    "placeholders": {
+      "what": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusNoModelBrowser": {
+    "message": "Chưa mô hình nào được tải xuống: hãy tải xuống một từ mục Cài đặt"
+  },
+  "errorNoModelBrowser": {
+    "message": "Chưa mô hình nào được tải xuống cho trình duyệt. Hãy tải về một từ mục Cài đặt."
+  },
+  "noticeEngineStopped": {
+    "message": "Động cơ trong trình duyệt đã dừng hoạt động: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "releaseTitleBrowser": {
+    "message": "Giải phóng bộ nhớ của mô hình, bao gồm bộ nhớ GPU. Lần dịch tiếp sẽ tải lại nó."
+  },
+  "deleteConfirm": {
+    "message": "Xóa $WHAT$ khỏi trình duyệt? Sử dụng nó lại nghĩa là tải nó về lại.",
+    "placeholders": {
+      "what": {
+        "content": "$1"
+      }
+    }
+  },
+  "doneSpeed": {
+    "message": "Hoàn tất · $TOKENS$ token · $SPEED$ token/s",
+    "placeholders": {
+      "tokens": {
+        "content": "$1"
+      },
+      "speed": {
+        "content": "$2"
+      }
+    }
+  },
+  "stopPage": {
+    "message": "Ngừng dịch trang này"
+  },
+  "stopPageTitle": {
+    "message": "Dừng dịch trang trong tab hiện tại; khung trên trang có thể tiếp tục dịch."
+  },
+  "statusGpuUnavailable": {
+    "message": "không thể sử dụng GPU"
+  },
+  "liveSpeed": {
+    "message": "$SPEED$ token/s",
+    "placeholders": {
+      "speed": {
+        "content": "$1"
+      }
+    }
+  },
+  "resetSettings": {
+    "message": "Đặt lại cài đặt"
+  },
+  "resetSettingsConfirm": {
+    "message": "Đặt lại cài đặt tiện ích mở rộng, gồm chấp nhận giấy phép và thiết bị đã đo? Các mô hình đã tải về vẫn được giữ nguyên."
+  },
+  "threads": {
+    "message": "Luồng"
+  },
+  "threadsAuto": {
+    "message": "Tự động"
+  },
+  "threadsCount": {
+    "message": "$COUNT$ luồng",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "engineAutoApp": {
+    "message": "Tự động (bây giờ là ứng dụng)",
+    "description": "The engine Automatic uses now: the app's"
+  },
+  "engineAutoBrowser": {
+    "message": "Tự động (bây giờ là từ trình duyệt)",
+    "description": "The engine Automatic uses now: the in-browser one"
+  },
+  "deviceAutoIs": {
+    "message": "Tự động ($WHAT$)",
+    "description": "The device Automatic uses, such as GPU or Vulkan0",
+    "placeholders": {
+      "what": {
+        "content": "$1",
+        "example": "GPU"
+      }
+    }
+  },
+  "deviceAutoApp": {
+    "message": "Tự động: $WHAT$",
+    "description": "Inside 'Same as the app (…)': the device the app's Automatic uses",
+    "placeholders": {
+      "what": {
+        "content": "$1",
+        "example": "Vulkan0"
+      }
+    }
+  },
+  "measure": {
+    "message": "Đo lường và lựa chọn",
+    "description": "Button: measure the GPU and the CPU again (as in the app)"
+  },
+  "measureTitle": {
+    "message": "Dịch một đoạn văn ngắn bằng mô hình hiện tại trên GPU và CPU, đồng thời tự động dùng cái nhanh hơn. Mất từ vài giây đến một phút; trong lúc đó, việc dịch trang sẽ chờ.",
+    "description": "Tooltip of the measure button"
+  },
+  "measuring": {
+    "message": "Đang đo lường…",
+    "description": "The measure button while measuring"
+  },
+  "measured": {
+    "message": "Đã đo lường: $RESULTS$",
+    "description": "The last measurement",
+    "placeholders": {
+      "results": {
+        "content": "$1",
+        "example": "GPU 61 tokens/s · CPU 18 tokens/s"
+      }
+    }
+  },
+  "measuredSpeed": {
+    "message": "$NAME$ $SPEED$ token/s",
+    "description": "One device's generation speed in the measurement",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "GPU"
+      },
+      "speed": {
+        "content": "$2",
+        "example": "61"
+      }
+    }
+  },
+  "measuredFailed": {
+    "message": "$NAME$ không chạy",
+    "description": "A device that failed in the measurement",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "GPU"
+      }
+    }
+  },
+  "statusMeasuringAgain": {
+    "message": "Đo lường GPU và CPU…",
+    "description": "Status while measuring again from the button"
+  },
+  "appGuide": {
+    "message": "Cách thiết lập ứng dụng",
+    "description": "Link after the in-browser engine's hint, to the README's steps for the app and the extension"
+  },
+  "appGuideUrl": {
+    "message": "https://github.com/tanakh/plamo-translate-desktop#browser-extension",
+    "description": "The README section on the browser extension, in this language"
+  },
+  "pageMarks": {
+    "message": "Định khung các đoạn văn đang được dịch",
+    "description": "Setting: a pulsing frame on the page over the paragraphs the engine is translating"
+  },
+  "pageNearby": {
+    "message": "Chỉ dịch gần vùng hiển thị",
+    "description": "Setting: page translation sends only the paragraphs within a screen of the view, and the others when scrolled to"
+  },
+  "parallelPages": {
+    "message": "Dịch các trang song song",
+    "description": "Setting (in-browser engine): page batches side by side"
+  },
+  "parallelPagesHint": {
+    "message": "Nhanh hơn, nhưng mỗi đoạn văn được dịch với lượng văn bản trước đó ít hơn, nên cách diễn đạt có thể hơi sai sót.",
+    "description": "Explanation under the parallel setting"
+  },
+  "pageNearbyHint": {
+    "message": "Phần còn lại sẽ được dịch khi bạn cuộn xuống đó.",
+    "description": "Explanation under the near-the-view setting"
+  },
+  "keepTranslations": {
+    "message": "Lưu lại các bản dịch để sử dụng lại",
+    "description": "Setting: translations are kept in the browser and reused when the same text is translated again"
+  },
+  "keepTranslationsHint": {
+    "message": "Văn bản đã được dịch trước đó (trang được tải lại, PDF được mở lại) sẽ được hiển thị ngay lập tức thay vì được dịch lại. Chỉ lưu trong trình duyệt này, không lưu trong cửa sổ riêng tư."
+  },
+  "keptCount": {
+    "message": "$COUNT$ được giữ lại.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "clearKept": {
+    "message": "Xoá"
+  },
+  "extensionUpdated": {
+    "message": "Các tập tin của tiện ích mở rộng hiện ở phiên bản $VERSION$. Tải lại để sử dụng chúng.",
+    "placeholders": {
+      "version": {
+        "content": "$1"
+      }
+    }
+  },
+  "extensionReload": {
+    "message": "Tải lại"
+  },
+  "extensionNewVersion": {
+    "message": "Phiên bản $VERSION$ của tiện ích mở rộng đã ra.",
+    "placeholders": {
+      "version": {
+        "content": "$1"
+      }
+    }
+  },
+  "extensionDownload": {
+    "message": "Tải về"
+  },
+  "checkUpdates": {
+    "message": "Kiểm tra các phiên bản mới"
+  },
+  "checkUpdatesHint": {
+    "message": "Hỏi GitHub tối đa một lần mỗi ngày xem có phiên bản mới hơn của tiện ích mở rộng."
+  }
+}
